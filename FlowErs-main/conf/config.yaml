@@ -1,0 +1,11 @@
+defaults:
+  - _self_
+  - model: FlowErs
+  - dataset: Houston2013 #Augsburg, MUUFL, Trento
+
+hydra:
+  run:
+    dir: ./outputs/${now:%Y-%m-%d}/${now:%H-%M-%S}
+  job:
+    env_set:
+      HYDRA_FULL_ERROR: 1
